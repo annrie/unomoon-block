@@ -3,7 +3,7 @@
  * Plugin Name: Uno Block
  * Plugin URI: https://github.com/annrie/unomoon-block
  * Description: UnoCSS-powered decorative heading blocks for the cielos theme.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: annrie
  * Author URI: https://phantomoon.com
  * License: MIT
