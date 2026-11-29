@@ -1,6 +1,23 @@
 # Changelog
 
 
+## v1.0.2
+
+[compare changes](https://github.com/annrie/unomoon-block/compare/v1.0.1...v1.0.2)
+
+### 📦 ビルド
+
+- **deps:** ⬆️ UnoCSS 66.13.0・vite 8.4.0 ほか minor を更新 ([4b04579](https://github.com/annrie/unomoon-block/commit/4b04579))
+
+### 🧹 ビルドプロセスまたは補助ツールの変更
+
+- **lint:** 🚨 ESLint を動くようにし、自動修正を当てる ([b314c29](https://github.com/annrie/unomoon-block/commit/b314c29))
+- 🔖 プラグインヘッダーの Version を 1.0.2 に合わせる ([5d9a68a](https://github.com/annrie/unomoon-block/commit/5d9a68a))
+
+### ❤️ Contributors
+
+- Annrie ([@annrie](https://github.com/annrie))
+
 ## v1.0.1
 
 
