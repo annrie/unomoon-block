@@ -10,6 +10,11 @@ overrides:
   # immutable: Immutable.Map/Set のハッシュ衝突 DoS (GHSA-xvcm-6775-5m9r) と
   #   List の 32bit trie オーバーフロー (GHSA-v56q-mh7h-f735)。sass 経由。
   immutable@^5.0.0: ^5.1.9
+  # katex: 既存の Prototype Pollution で trust の制限を回避できる (GHSA-238p-pmpm-9mq7、Low)。
+  #   @eslint/markdown 経由の lint 用。2026-12-23
+  katex@^0.16.0: ^0.18.2
+  # minimatch: キャッシュの重み付け回避 (GHSA-3924-r96c-gp9w、修正 11.0.10)。eslint 経由。2026-12-23
+  minimatch@^11.0.0: ^11.0.10
   # picomatch: POSIX 文字クラスのメソッド注入 (GHSA-3v7f-55p6-f55p) と extglob の ReDoS
   #   (GHSA-c2c7-rcm5-vvqj)。@parcel/watcher → micromatch 経由の 2 系のみ(4 系は対象外)。
   picomatch@^2.0.0: ^2.3.2
